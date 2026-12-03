@@ -2,10 +2,7 @@
  * Single source of truth for store links.
  * /get, /ios and /android all read from this file. Update links here only.
  *
- * The noscript fallback links on /ios and /android duplicate these URLs as
- * plain hrefs for visitors with JavaScript disabled. If you change a URL
- * here, update the matching noscript href in ios/index.html and
- * android/index.html too.
+ * Leave unavailable listings null so visitors see a coming-soon state.
  */
 var STORE_LINKS = {
   // The App Store listing does not exist yet. Leave this null so every App
@@ -14,5 +11,5 @@ var STORE_LINKS = {
   // Store URL (e.g. https://apps.apple.com/app/idXXXXXXXXXX) once App Store
   // Connect assigns the app its ID.
   ios: null,
-  android: "https://play.google.com/store/apps/details?id=com.taptags.app"
+  android: null
 };

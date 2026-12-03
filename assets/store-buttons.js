@@ -14,7 +14,7 @@
   Object.keys(STORE_LINKS).forEach(function (platform) {
     if (STORE_LINKS[platform]) return;
 
-    var label = platform === "ios" ? "App Store" : "Google Play";
+    var label = platform === "ios" ? "the App Store" : "Google Play";
     var buttons = document.querySelectorAll('[data-store="' + platform + '"]');
 
     buttons.forEach(function (el) {
@@ -22,7 +22,7 @@
       el.removeAttribute("href");
       el.setAttribute("aria-disabled", "true");
       el.setAttribute("tabindex", "-1");
-      el.innerHTML = '<span class="coming-soon-label">Coming soon to the ' + label + "</span>";
+      el.innerHTML = '<span class="coming-soon-label">Coming soon to ' + label + "</span>";
     });
   });
 })();
