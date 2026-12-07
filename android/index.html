@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TapTags for Android</title>
+<meta name="description" content="Availability of TapTags on Google Play.">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/stores.js"></script>
+<script>
+  // Insert the meta refresh before the page paints, using the single
+  // store-links config file as the source of the URL.
+  if (STORE_LINKS.android) {
+    document.write('<meta http-equiv="refresh" content="0;url=' + STORE_LINKS.android + '">');
+  }
+</script>
+</head>
+<body>
+<div class="get">
+  <img class="icon" src="/assets/img/icon-512.png" alt="TapTags">
+  <h1 id="android-heading">Coming soon to Google Play</h1>
+  <p class="lede" id="android-lede">TapTags is not on Google Play yet. Check back soon.</p>
+  <p class="stores">
+    <a class="store-btn secondary" id="android-link" hidden>Tap here if you are not redirected</a>
+  </p>
+</div>
+<script>
+  if (STORE_LINKS.android) {
+    document.getElementById("android-heading").textContent = "Opening Google Play";
+    document.getElementById("android-lede").textContent = "Taking you to TapTags on Google Play.";
+    var link = document.getElementById("android-link");
+    link.href = STORE_LINKS.android;
+    link.hidden = false;
+  }
+</script>
+</body>
+</html>
